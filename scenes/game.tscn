@@ -25,4 +25,4 @@ shape = SubResource("RectangleShape2D_lnu2h")
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=178184915]
 visible = false
 position = Vector2(144, 64)
-zoom = Vector2(4, 4)
+zoom = Vector2(2.5, 2.5)

@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://c4dv343psyka6"]
 
-[ext_resource type="Texture2D" uid="uid://dgqphsak373qa" path="res://assets/Tiles.png" id="1_tqlae"]
+[ext_resource type="Texture2D" uid="uid://bs8i0g6jbc3b7" path="res://assets/tile_sheet.png" id="1_6bc1l"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_amt85"]
-atlas = ExtResource("1_tqlae")
-region = Rect2(-1, 32, 32, 32)
+[sub_resource type="AtlasTexture" id="AtlasTexture_aychv"]
+atlas = ExtResource("1_6bc1l")
+region = Rect2(0, 224, 32, 32)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ahj1r"]
 size = Vector2(32, 32)
@@ -14,7 +14,7 @@ size = Vector2(32, 32)
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1137793638]
 
 [node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=2026321213]
-texture = SubResource("AtlasTexture_amt85")
+texture = SubResource("AtlasTexture_aychv")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=91048791]
 shape = SubResource("RectangleShape2D_ahj1r")

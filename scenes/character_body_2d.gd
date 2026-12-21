@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
-const SPEED = 200
-const JUMP_VELOCITY = -600.0
+const SPEED = 50
+const JUMP_VELOCITY = -800.0
 
 func _physics_process(delta: float) -> void:
 	velocity.x = 400
@@ -14,6 +14,7 @@ func _physics_process(delta: float) -> void:
 		velocity.y = JUMP_VELOCITY
 		
 	if Input.is_action_just_released("ui_accept") and velocity.y < 0:
-		velocity.y *= 0.5
-
+		for i in 4:
+			velocity.y *= 0.8
+	
 	move_and_slide()

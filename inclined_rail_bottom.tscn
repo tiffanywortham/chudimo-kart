@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://ca4kn1m76adra"]
+
+[ext_resource type="Texture2D" uid="uid://bs8i0g6jbc3b7" path="res://assets/tile_sheet.png" id="1_srodh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y186f"]
+atlas = ExtResource("1_srodh")
+region = Rect2(32, 224, 32, 32)
+
+[node name="Node2D" type="Node2D" unique_id=1970451942]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1030420349]
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1531401131]
+texture = SubResource("AtlasTexture_y186f")
